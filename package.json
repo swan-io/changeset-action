@@ -56,6 +56,9 @@
   "resolutions": {
     "**/@octokit/core": "4.2.0",
     "trim": "^0.0.3",
-    "y18n": "^4.0.1"
+    "y18n": "^4.0.1",
+    "**/spawndamnit/cross-spawn": "^7.1.1",
+    "**/external-editor/tmp": "^0.2.6",
+    "**/@actions/http-client/undici": "^6.29.1"
   }
 }
